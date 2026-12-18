@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhi Yadav — Portfolio (Week 2: CSS)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#">Abhi<span>Yadav</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-kicker">Full Stack Web Developer</p>
+      <h1>Hi, I'm Abhi Yadav</h1>
+      <p class="hero-text">BTech CSE student from Lucknow building web apps with Python, JavaScript and modern cloud tools.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="https://github.com/abhiyadavj2006-del" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>I build student-focused platforms like HackathonRivals and take part in hackathons across India. This page is my Skill Nexis Week 2 assignment — the Week 1 HTML portfolio, now styled with CSS.</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+        <li>Flask</li><li>Supabase</li><li>REST APIs</li><li>Google Cloud</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>HackathonRivals</h3>
+          <p>Student hackathon community platform.</p>
+          <a href="https://hackathonrivals.in" target="_blank" rel="noopener">hackathonrivals.in</a>
+        </article>
+        <article class="card">
+          <h3>clude</h3>
+          <p>AI chat app live on Vercel.</p>
+          <a href="https://clude-abhi-f4ad.vercel.app" target="_blank" rel="noopener">clude-abhi-f4ad.vercel.app</a>
+        </article>
+        <article class="card">
+          <h3>NoticeSetu</h3>
+          <p>Notice management project from Rack It Up 2026.</p>
+          <a href="https://github.com/abhiyadavj2006-del/noticesetu" target="_blank" rel="noopener">GitHub repo</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form class="contact-form">
+        <label>Name <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Abhi Yadav · Skill Nexis Web Development — Week 2 (CSS)</p>
+  </footer>
+</body>
+</html>
